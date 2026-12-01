@@ -1,6 +1,6 @@
 {
   "name": "Monad Mainnet",
-  "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/assets/monad.svg",
+  "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/assets/monad.svg",
   "keywords": ["monad mainnet"],
   "timestamp": "2025-12-19T09:33:07.808077+00:00",
   "tokens": [
@@ -17,7 +17,7 @@
           "bridgeAddress": "0x9CaB7Ede13dc56652E44D2404E969C212f22689b"
         }
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/AUSD/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/AUSD/logo.svg"
     },
     {
       "chainId": 143,
@@ -28,7 +28,7 @@
       "extensions": {
         "coinGeckoId": "mu-digital-aznd"
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/AZND/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/AZND/logo.svg"
     },
     {
       "chainId": 143,
@@ -42,7 +42,7 @@
           "bridgeAddress": "0x33566fE5976AAa420F3d5C64996641Fc3858CaDB"
         }
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/BTC.b/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/BTC.b/logo.svg"
     },
     {
       "chainId": 143,
@@ -57,7 +57,7 @@
           "bridgeAddress": "0xF59D81cd43f620E722E07f9Cb3f6E41B031017a3"
         }
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/Cake/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/Cake/logo.svg"
     },
     {
       "chainId": 143,
@@ -65,7 +65,7 @@
       "name": "Pixie Dust",
       "symbol": "DUST",
       "decimals": 18,
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/DUST/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/DUST/logo.svg"
     },
     {
       "chainId": 143,
@@ -80,7 +80,7 @@
           "bridgeAddress": "0x831257BFa5478111d2327e08c4068ec37Ac14B81"
         }
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/EUL/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/EUL/logo.svg"
     },
     {
       "chainId": 143,
@@ -91,7 +91,7 @@
       "extensions": {
         "coinGeckoId": "folks"
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/FOLKS/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/FOLKS/logo.svg"
     },
     {
       "chainId": 143,
@@ -102,7 +102,7 @@
       "extensions": {
         "coinGeckoId": "idrx"
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/IDRX/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/IDRX/logo.svg"
     },
     {
       "chainId": 143,
@@ -117,7 +117,7 @@
           "bridgeAddress": "0x33566fE5976AAa420F3d5C64996641Fc3858CaDB"
         }
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/LBTC/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/LBTC/logo.svg"
     },
     {
       "chainId": 143,
@@ -125,7 +125,7 @@
       "name": "LeverUp",
       "symbol": "LV",
       "decimals": 18,
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/LV/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/LV/logo.svg"
     },
     {
       "chainId": 143,
@@ -133,7 +133,7 @@
       "name": "LeverUp MON",
       "symbol": "LVMON",
       "decimals": 18,
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/LVMON/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/LVMON/logo.svg"
     },
     {
       "chainId": 143,
@@ -141,7 +141,7 @@
       "name": "LeverUp USD",
       "symbol": "LVUSD",
       "decimals": 18,
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/LVUSD/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/LVUSD/logo.svg"
     },
     {
       "chainId": 143,
@@ -152,7 +152,7 @@
       "extensions": {
         "coinGeckoId": "monad"
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/MON/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/MON/logo.svg"
     },
     {
       "chainId": 143,
@@ -163,7 +163,7 @@
       "extensions": {
         "coinGeckoId": "monad"
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/MON/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/MON/logo.svg"
     },
     {
       "chainId": 143,
@@ -171,7 +171,7 @@
       "name": "Monad Vault",
       "symbol": "MVT",
       "decimals": 18,
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/MVT/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/MVT/logo.svg"
     },
     {
       "chainId": 143,
@@ -186,7 +186,7 @@
           "bridgeAddress": "0x33566fE5976AAa420F3d5C64996641Fc3858CaDB"
         }
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/NXPC/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/NXPC/logo.svg"
     },
     {
       "chainId": 143,
@@ -201,7 +201,7 @@
           "bridgeAddress": "0x0B2719cdA2F10595369e6673ceA3Ee2EDFa13BA7"
         }
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/SOL/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/SOL/logo.svg"
     },
     {
       "chainId": 143,
@@ -216,7 +216,7 @@
           "bridgeAddress": "0x33566fE5976AAa420F3d5C64996641Fc3858CaDB"
         }
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/SolvBTC/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/SolvBTC/logo.svg"
     },
     {
       "chainId": 143,
@@ -231,7 +231,7 @@
           "bridgeAddress": "0x33566fE5976AAa420F3d5C64996641Fc3858CaDB"
         }
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/USD1/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/USD1/logo.svg"
     },
     {
       "chainId": 143,
@@ -246,7 +246,7 @@
           "bridgeAddress": "0x28b5a0e9C621a5BadaA536219b3a228C8168cf5d"
         }
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/USDC/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/USDC/logo.svg"
     },
     {
       "chainId": 143,
@@ -261,7 +261,7 @@
           "bridgeAddress": "0x9151434b16b9763660705744891fA906F660EcC5"
         }
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/USDT0/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/USDT0/logo.svg"
     },
     {
       "chainId": 143,
@@ -276,7 +276,7 @@
           "bridgeAddress": "0x0555E30da8f98308EdB960aa94C0Db47230d2B9c"
         }
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/WBTC/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/WBTC/logo.svg"
     },
     {
       "chainId": 143,
@@ -291,7 +291,7 @@
           "bridgeAddress": "0x92957b3D0CaB3eA7110fEd1ccc4eF564981a59Fc"
         }
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/WETH/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/WETH/logo.svg"
     },
     {
       "chainId": 143,
@@ -302,7 +302,7 @@
       "extensions": {
         "coinGeckoId": "wrapped-monad"
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/WMON/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/WMON/logo.svg"
     },
     {
       "chainId": 143,
@@ -317,7 +317,7 @@
           "bridgeAddress": "0x21cAef8A43163Eea865baeE23b9C2E327696A3bf"
         }
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/XAUt0/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/XAUt0/logo.svg"
     },
     {
       "chainId": 143,
@@ -325,7 +325,7 @@
       "name": "aPriori Monad LST",
       "symbol": "aprMON",
       "decimals": 18,
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/aprMON/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/aprMON/logo.svg"
     },
     {
       "chainId": 143,
@@ -333,7 +333,7 @@
       "name": "earnAUSD",
       "symbol": "earnAUSD",
       "decimals": 6,
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/earnAUSD/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/earnAUSD/logo.svg"
     },
     {
       "chainId": 143,
@@ -348,7 +348,7 @@
           "bridgeAddress": "0x7A911b0bD4F067FB8DAFF734A78E7A72865100d8"
         }
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/ezETH/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/ezETH/logo.svg"
     },
     {
       "chainId": 143,
@@ -359,7 +359,7 @@
       "extensions": {
         "coinGeckoId": "magma-staked-monad"
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/gMON/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/gMON/logo.svg"
     },
     {
       "chainId": 143,
@@ -370,7 +370,7 @@
       "extensions": {
         "coinGeckoId": "mu-digital-locked-aznd"
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/loAZND/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/loAZND/logo.svg"
     },
     {
       "chainId": 143,
@@ -378,7 +378,7 @@
       "name": "mcMON",
       "symbol": "mcMON",
       "decimals": 18,
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/mcMON/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/mcMON/logo.svg"
     },
     {
       "chainId": 143,
@@ -389,7 +389,7 @@
       "extensions": {
         "coinGeckoId": "mu-digital-mubond"
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/muBOND/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/muBOND/logo.svg"
     },
     {
       "chainId": 143,
@@ -404,7 +404,7 @@
           "bridgeAddress": "0x37D6382B6889cCeF8d6871A8b60E667115eDDBcF"
         }
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/pufETH/logo.png"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/pufETH/logo.png"
     },
     {
       "chainId": 143,
@@ -412,7 +412,7 @@
       "name": "sAUSD",
       "symbol": "sAUSD",
       "decimals": 6,
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/sAUSD/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/sAUSD/logo.svg"
     },
     {
       "chainId": 143,
@@ -423,7 +423,7 @@
       "extensions": {
         "coinGeckoId": "kintsu-staked-monad"
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/sMON/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/sMON/logo.svg"
     },
     {
       "chainId": 143,
@@ -434,7 +434,7 @@
       "extensions": {
         "coinGeckoId": "shmonad"
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/shMON/logo.png"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/shMON/logo.png"
     },
     {
       "chainId": 143,
@@ -442,7 +442,7 @@
       "name": "Sumerian BTC",
       "symbol": "suBTC",
       "decimals": 18,
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/suBTC/logo.png"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/suBTC/logo.png"
     },
     {
       "chainId": 143,
@@ -450,7 +450,7 @@
       "name": "Sumerian ETH",
       "symbol": "suETH",
       "decimals": 18,
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/suETH/logo.png"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/suETH/logo.png"
     },
     {
       "chainId": 143,
@@ -458,7 +458,7 @@
       "name": "Sumerian USD",
       "symbol": "suUSD",
       "decimals": 18,
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/suUSD/logo.png"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/suUSD/logo.png"
     },
     {
       "chainId": 143,
@@ -473,7 +473,7 @@
           "bridgeAddress": "0xA3D68b74bF0528fdD07263c60d6488749044914b"
         }
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/weETH/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/weETH/logo.svg"
     },
     {
       "chainId": 143,
@@ -488,7 +488,7 @@
           "bridgeAddress": "0x4809010926aec940b550D34a46A52739f996D75D"
         }
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/wsrUSD/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/wsrUSD/logo.svg"
     },
     {
       "chainId": 143,
@@ -503,7 +503,7 @@
           "bridgeAddress": "0x33566fE5976AAa420F3d5C64996641Fc3858CaDB"
         }
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/wstETH/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/wstETH/logo.svg"
     },
     {
       "chainId": 143,
@@ -518,7 +518,7 @@
           "bridgeAddress": "0x33566fE5976AAa420F3d5C64996641Fc3858CaDB"
         }
       },
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/xSolvBTC/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/xSolvBTC/logo.svg"
     }
   ],
   "version": {
