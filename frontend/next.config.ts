@@ -35,7 +35,7 @@ const nextConfig: NextConfig = {
       {
         protocol: 'https',
         hostname: 'raw.githubusercontent.com',
-        pathname: '/monad-crypto/token-list/**',
+        pathname: '/monad-xyz/token-list/**',
       },
     ],
   },
